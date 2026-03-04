@@ -184,13 +184,16 @@ body {
 }
 
 .play-area section span {
-  display: block;
+  /* use flex to center the X/O both vertically and horizontally */
+  display: flex;
+  align-items: center;
+  justify-content: center;
   height: 90px;
   width: 90px;
   margin: 2px;
   color: #5372F0;
   font-size: 40px;
-  line-height: 80px;
+  /* remove line-height since flex handles vertical centering */
   text-align: center;
   border-radius: 5px;
   background: #fff;
